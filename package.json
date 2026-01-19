@@ -1,0 +1,36 @@
+{
+    "name": "genial",
+    "version": "2.2.0",
+    "description": "Genial - React Next Multi-Niche Landing Templates",
+    "main": "index.js",
+    "scripts": {
+        "dev": "next dev -p 3002",
+        "build": "next build && next export",
+        "start": "next start",
+        "export": "next export"
+    },
+    "author": "EnvyTheme.com",
+    "license": "ISC",
+    "dependencies": {
+        "firebase": "^8.6.7",
+        "firebase-admin": "^9.9.0",
+        "less": "^3.13.1",
+        "mixitup": "^3.3.1",
+        "next": "^10.2.3",
+        "prop-types": "^15.7.2",
+        "react": "^17.0.2",
+        "react-accessible-accordion": "^3.3.4",
+        "react-anchor-link-smooth-scroll": "^1.0.12",
+        "react-countup": "^4.3.3",
+        "react-dom": "^17.0.2",
+        "react-image-lightbox": "^5.1.1",
+        "react-modal-video": "^1.2.6",
+        "react-owl-carousel3": "^2.2.5",
+        "react-preloading-screen": "^1.0.2",
+        "react-sweet-progress": "^1.1.2",
+        "react-visibility-sensor": "^5.1.1",
+        "sass": "^1.32.8",
+        "uuidv4": "^6.2.10",
+        "wowjs": "^1.1.3"
+    }
+}
